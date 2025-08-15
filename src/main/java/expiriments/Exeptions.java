@@ -22,7 +22,7 @@ uncheckedExeptionStr(strArray);
         System.out.println("Created exception! ");
 
     }
-        System.out.println("Program is working");
+        System.out.println("Program is working!");
 
 
     }
