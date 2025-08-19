@@ -33,5 +33,6 @@ uncheckedExeptionStr(strArray);
 
     private static void checkedExeption() throws InterruptedException {
         Thread.sleep(3000);
+
     }
 }
